@@ -1,5 +1,6 @@
 import { useBooking } from '../../hooks/useBooking';
 import { formatAud } from '../../utils/formatters';
+import ImageCarousel from './ImageCarousel';
 
 // Background shown behind each workshop image while it loads.
 const IMAGE_ACCENT_CLASSES = {
@@ -12,6 +13,10 @@ const IMAGE_ACCENT_CLASSES = {
 export default function WorkshopCard({ workshop }) {
   const { openBooking } = useBooking();
   const accentClass = IMAGE_ACCENT_CLASSES[workshop.accent] ?? IMAGE_ACCENT_CLASSES.brand;
+  const images = [
+    { imageUrl: workshop.imageUrl, imageAlt: workshop.imageAlt, imagePosition: workshop.imagePosition },
+    ...(workshop.extraImages ?? []),
+  ];
 
   function handleBook() {
     openBooking({
@@ -27,18 +32,12 @@ export default function WorkshopCard({ workshop }) {
     <article className="bg-brand-50 rounded-2xl p-6 border border-brand-100 hover:border-brand-300 transition-all hover:shadow-lg flex flex-col justify-between">
       <div>
         <div className={`aspect-square rounded-xl mb-5 overflow-hidden relative ${accentClass}`}>
-          <img
-            src={workshop.imageUrl}
-            alt={workshop.imageAlt}
-            loading="lazy"
-            className="w-full h-full object-cover"
-            style={workshop.imagePosition ? { objectPosition: workshop.imagePosition } : undefined}
-          />
-          <span className="absolute top-2 left-2 bg-white/90 text-brand-900 text-[10px] font-bold px-2.5 py-1 rounded-md">
+          <ImageCarousel images={images} label={workshop.title} />
+          <span className="pointer-events-none absolute top-2 left-2 bg-white/90 text-brand-900 text-[10px] font-bold px-2.5 py-1 rounded-md">
             {workshop.durationLabel}
           </span>
           {workshop.launchPrice && (
-            <span className="absolute top-2 right-2 bg-pastel-yellow text-brand-800 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md">
+            <span className="pointer-events-none absolute top-2 right-2 bg-pastel-yellow text-brand-800 text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md">
               Launch price
             </span>
           )}

@@ -3,10 +3,16 @@ import christmasHeartImage from '../assets/christmas-heart-tealight-card.jpg';
 import diffuserWorkshopImage from '../assets/diffuser-workshop.jpg';
 import candleWorkshopImage from '../assets/candle-workshop.jpg';
 import scentedKeychainImage from '../assets/scented-keychain-workshop.jpg';
+import tealightHeartInHandImage from '../assets/tealight-heart-in-hand.jpg';
+import tealightLetterMouldsImage from '../assets/tealight-letter-moulds.jpg';
+import diffuserLabelBottleImage from '../assets/diffuser-label-bottle.jpg';
+import keychainBeadTrayImage from '../assets/keychain-bead-tray.jpg';
+import candlePouringWaxImage from '../assets/candle-pouring-wax.jpg';
 
 // Local workshop catalogue. Firestore documents in the `workshops` collection use the same shape
 // (plus an optional numeric `sortOrder`). `accent` picks the image background colour in WorkshopCard;
 // optional `imagePosition` (CSS object-position) adjusts how the image is cropped.
+// Optional `extraImages` ({ imageUrl, imageAlt, imagePosition? }) turn the card image into a carousel.
 // Optional `bookingUrls` maps a group size to its own Cal.com (or Calendly) booking link, e.g. { 1: '...', 2: '...' },
 // so each size can carry its own price. Otherwise `calendlyUrl` is the workshop's single Calendly event link
 // (e.g. https://calendly.com/yokiehome-scentbar/<event>); without either, booking opens the main Calendly page
@@ -41,6 +47,18 @@ export const workshops = [
     },
     imageUrl: christmasHeartImage,
     imageAlt: 'Heart-shaped tealights topped with letters spelling MERRY XMAS on a marble tray',
+    extraImages: [
+      {
+        imageUrl: tealightHeartInHandImage,
+        imageAlt: 'Placing a wax letter on a heart tealight held in the palm, with XMAS tealights on a marble tray behind',
+        imagePosition: 'center 60%',
+      },
+      {
+        imageUrl: tealightLetterMouldsImage,
+        imageAlt: 'Lifting wax letters out of a silicone alphabet mould with tweezers above heart tealights',
+        imagePosition: 'center 60%',
+      },
+    ],
     accent: 'yellow',
     inclusions: [
       '4 Heart-Shaped Tealights',
@@ -68,6 +86,12 @@ export const workshops = [
     imageUrl: diffuserWorkshopImage,
     imageAlt: 'Yokie Scent 200ml reed diffuser and 10ml room mist casting soft shadows',
     imagePosition: 'center 85%',
+    extraImages: [
+      {
+        imageUrl: diffuserLabelBottleImage,
+        imageAlt: 'Hands holding a clear 200ml diffuser bottle with an embossed Yokie Scent hand crafted label',
+      },
+    ],
     accent: 'brand',
     inclusions: [
       '200ml Diffuser & Fibre Reeds, Gift-Boxed',
@@ -94,6 +118,13 @@ export const workshops = [
     },
     imageUrl: candleWorkshopImage,
     imageAlt: 'Close-up of a hand-poured Yokie Scent two-wick candle with an embossed grey label',
+    extraImages: [
+      {
+        imageUrl: candlePouringWaxImage,
+        imageAlt: 'Pouring scented wax from a steel jug into a labelled two-wick candle glass',
+        imagePosition: 'center 55%',
+      },
+    ],
     accent: 'yellow',
     inclusions: [
       '800ml Candle in Your Own Scent',
@@ -115,6 +146,12 @@ export const workshops = [
     calendlyUrl: 'https://calendly.com/yokiehome-scentbar/mood-perfume-scented-keychain',
     imageUrl: scentedKeychainImage,
     imageAlt: 'Cream and silver beaded charm keychain with a star charm, letter bead and fluffy scent ball, beside a Scented Blend perfume spray',
+    extraImages: [
+      {
+        imageUrl: keychainBeadTrayImage,
+        imageAlt: 'Choosing pearl, star and silver beads from a wooden tray to string a scented keychain',
+      },
+    ],
     accent: 'pink',
     inclusions: [
       '10ml Perfume Spray Blended to Your Mood',

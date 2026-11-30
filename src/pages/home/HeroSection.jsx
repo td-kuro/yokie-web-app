@@ -1,5 +1,7 @@
+import giftBoxImage from '../../assets/cozy-light-gift-box.jpg';
 import heroImage from '../../assets/noel-night-christmas-2026.jpg';
 import FloatingBadge from '../../components/ui/FloatingBadge';
+import ImageCarousel from '../../components/workshops/ImageCarousel';
 import { workshops } from '../../data/workshops';
 import { useBooking } from '../../hooks/useBooking';
 import { formatAud } from '../../utils/formatters';
@@ -11,6 +13,17 @@ const TRUST_HIGHLIGHTS = [
   { value: '100%', label: 'IFRA Safe' },
   { value: '100+', label: 'Guests Welcomed' },
   { value: '4 ★', label: 'Event Rating' },
+];
+
+const HERO_IMAGES = [
+  {
+    imageUrl: heroImage,
+    imageAlt: 'Yokie Scent Noel Night Christmas Collection 2026: petite heart candles spelling LOVE XMAS',
+  },
+  {
+    imageUrl: giftBoxImage,
+    imageAlt: 'Yokie Scent Cozy Light scented natural wax candle in a brown gift box tied with a ribbon, beside the candle and a reed diffuser',
+  },
 ];
 
 export default function HeroSection() {
@@ -65,13 +78,8 @@ export default function HeroSection() {
             <div className="relative mx-auto max-w-md lg:max-w-none">
               <div className="glass-card rounded-3xl p-6 sm:p-8 shadow-xl relative z-20">
                 <div className="aspect-4/5 rounded-2xl bg-brand-100 overflow-hidden mb-6 relative">
-                  <img
-                    src={heroImage}
-                    alt="Yokie Scent Noel Night Christmas Collection 2026: petite heart candles spelling LOVE XMAS"
-                    fetchPriority="high"
-                    className="w-full h-full object-cover"
-                  />
-                  <span className="absolute top-3 right-3 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-brand-800 shadow-sm">
+                  <ImageCarousel images={HERO_IMAGES} label="Christmas collection" priority />
+                  <span className="pointer-events-none absolute top-3 right-3 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-brand-800 shadow-sm">
                     Live Station Setup
                   </span>
                 </div>

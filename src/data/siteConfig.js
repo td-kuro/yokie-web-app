@@ -2,7 +2,7 @@ export const siteConfig = {
   name: 'Yokie Scent Studio',
   shortName: 'YOKIE SCENT',
   description: 'Bespoke sensory workshops, portable fragrance tools, and mind-wellness activations.',
-  email: 'hello@createwithyokiescents.com',
+  email: 'yokiehome_scentbar@gmail.com',
   location: 'Melbourne CBD & South Melbourne Pop-Ups',
   instagramHandle: '@yokiescents_melb_workshop',
   // Profile link used by the gallery (photos, Instagram tile, follow link) and the footer.

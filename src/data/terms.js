@@ -342,7 +342,7 @@ export const legalDocuments = [
         blocks: [
           {
             clause: '18.1',
-            text: 'If you are dissatisfied, please contact us at hello@createwithyokiescents.com with your name, the email address used for your booking, a description of the issue and the outcome you seek.',
+            text: 'If you are dissatisfied, please contact us at yokiehome_scentbar@gmail.com with your name, the email address used for your booking, a description of the issue and the outcome you seek.',
           },
           {
             clause: '18.2',
@@ -400,7 +400,7 @@ export const legalDocuments = [
             items: [
               'Yokie Scent (sole trader)',
               'ABN: 92 523 947 976',
-              'Email: hello@createwithyokiescents.com',
+              'Email: yokiehome_scentbar@gmail.com',
               'Instagram: @yokiescents_melb_workshop',
             ],
           },
@@ -441,7 +441,7 @@ export const legalDocuments = [
             text: 'Subject to section 6, no refund is payable where a booking has not been cancelled with at least forty-eight (48) hours’ notice before the start time and the Participant does not arrive within thirty (30) minutes after the start time.',
           },
           {
-            text: 'To reschedule or cancel, email hello@createwithyokiescents.com or message us on Instagram @yokiescents_melb_workshop with your name and booking date. Notice is measured from the time we receive your message.',
+            text: 'To reschedule or cancel, email yokiehome_scentbar@gmail.com or message us on Instagram @yokiescents_melb_workshop with your name and booking date. Notice is measured from the time we receive your message.',
           },
         ],
       },
@@ -566,7 +566,7 @@ export const legalDocuments = [
         heading: 'Questions and complaints',
         blocks: [
           {
-            text: 'Contact us at hello@createwithyokiescents.com or on Instagram @yokiescents_melb_workshop. We acknowledge messages within three (3) business days and aim to resolve matters within fourteen (14) days.',
+            text: 'Contact us at yokiehome_scentbar@gmail.com or on Instagram @yokiescents_melb_workshop. We acknowledge messages within three (3) business days and aim to resolve matters within fourteen (14) days.',
           },
         ],
       },
