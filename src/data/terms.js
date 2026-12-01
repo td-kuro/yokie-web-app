@@ -11,7 +11,7 @@ export const legalDocuments = [
   {
     id: 'terms-and-conditions',
     title: 'Terms and Conditions of Service',
-    lastUpdated: '15 November 2026',
+    lastUpdated: '1 December 2026',
     sections: [
       {
         heading: 'Introduction and definitions',
@@ -26,7 +26,7 @@ export const legalDocuments = [
           },
           {
             clause: '1.3',
-            text: 'By making a booking, you confirm that you have read and accepted these Terms, our Refund Policy and our Privacy Policy, and that you are authorised to accept them on behalf of every Participant included in your booking.',
+            text: 'By making a booking, you confirm that you have read and accepted these Terms (including how we handle your personal information under clause 19) and our Refund Policy, and that you are authorised to accept them on behalf of every Participant included in your booking.',
           },
         ],
       },
@@ -358,7 +358,53 @@ export const legalDocuments = [
         heading: 'Privacy',
         blocks: [
           {
-            text: 'We collect, use and disclose your personal information in accordance with our Privacy Policy. By making a booking, you consent to that handling.',
+            clause: '19.1',
+            text: 'We collect, use and disclose your personal information as set out in this clause. By making a booking, you consent to that handling. We handle personal information in line with the Australian Privacy Principles (APPs) in the Privacy Act 1988 (Cth).',
+          },
+          {
+            clause: '19.2',
+            lead: 'What we collect.',
+            text: 'When you book or contact us, we collect your name, email address and phone number, the details of your booking (Workshop, date, time, number of Participants and venue), and any allergy, sensitivity or medical information you give us under clause 6. Information about allergies and medical conditions is sensitive information under the Privacy Act. We collect it only with your consent and use it only to keep Participants safe.',
+          },
+          {
+            clause: '19.3',
+            lead: 'How we collect it.',
+            text: 'We collect personal information directly from you, through our website, our booking platform, email, Instagram messages or in person. If you book for other Participants, you confirm that they have agreed to you giving us their information, and you agree to tell them about this clause.',
+          },
+          {
+            clause: '19.4',
+            lead: 'How we use it.',
+            text: 'We use your personal information to manage your booking and payment, contact you about your Workshop, keep Participants safe, respond to enquiries and complaints, and meet our legal obligations. We will only send you marketing messages if you have agreed to receive them, and every message will include a way to unsubscribe, as required by the Spam Act 2003 (Cth).',
+          },
+          {
+            clause: '19.5',
+            lead: 'Who we share it with.',
+            text: 'We share personal information only with service providers that help us run our business, such as our booking platform (Cal.com), our payment provider, our email provider and our website host, and only as far as they need it to provide their services. We do not sell your personal information.',
+          },
+          {
+            clause: '19.6',
+            lead: 'Overseas storage.',
+            text: 'Some of these providers store information outside Australia, including in the United States. Before we disclose your information to them, we take reasonable steps to ensure that they handle it in a way that is consistent with the APPs.',
+          },
+          {
+            clause: '19.7',
+            lead: 'Our website.',
+            text: 'Our website does not use advertising or analytics cookies. Our embedded booking calendar and the fonts we use are provided by third parties, which may receive technical information such as your IP address and browser type under their own privacy policies (see clause 14).',
+          },
+          {
+            clause: '19.8',
+            lead: 'Security and retention.',
+            text: 'We take reasonable steps to protect your personal information from misuse, interference and loss, and from unauthorised access, modification or disclosure. When we no longer need it, we destroy it or de-identify it. If a data breach is likely to result in serious harm to you, we will notify you as soon as practicable and tell you what steps you can take.',
+          },
+          {
+            clause: '19.9',
+            lead: 'Access and correction.',
+            text: 'You may ask to access or correct the personal information we hold about you by emailing yokiehome_scentbar@gmail.com. We will respond within 30 days. If we refuse a request, we will tell you why.',
+          },
+          {
+            clause: '19.10',
+            lead: 'Privacy complaints.',
+            text: 'If you have a concern about how we have handled your personal information, please contact us first under clause 18. If you are not satisfied with our response, you may be able to contact the Office of the Australian Information Commissioner (OAIC) at www.oaic.gov.au or on 1300 363 992.',
           },
         ],
       },
@@ -379,7 +425,7 @@ export const legalDocuments = [
           },
           {
             clause: '21.2',
-            text: 'These Terms, together with our Refund Policy and Privacy Policy, are the entire agreement between you and us in relation to your booking.',
+            text: 'These Terms (including clause 19 on privacy), together with our Refund Policy, are the entire agreement between you and us in relation to your booking.',
           },
           {
             clause: '21.3',
