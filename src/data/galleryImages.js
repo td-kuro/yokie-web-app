@@ -1,22 +1,28 @@
 // Local "Workshop Moments" gallery. Firestore documents in the `galleryImages` collection use the same shape.
 // Add `postUrl` to link a photo to one Instagram post; without it, the photo links to the profile.
+import catchUpPost from '../assets/gallery-ig-catch-up.jpg';
+import newInTheLabPost from '../assets/gallery-ig-new-in-the-lab.jpg';
+import springBloomingPost from '../assets/gallery-ig-spring-blooming.jpg';
 import christmasCandles from '../assets/gallery-christmas-candles.jpg';
 
 export const galleryImages = [
   {
-    id: 'liquid-diffuser',
-    imageUrl: 'https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&q=80&w=300',
-    imageAlt: 'Liquid diffuser blending station',
+    id: 'catch-up-post',
+    imageUrl: catchUpPost,
+    imageAlt: 'Candlelit workshop table with a brass lamp: Gather your group. Book your table.',
+    postUrl: 'https://www.instagram.com/p/DgXDzABB5Hu/',
   },
   {
-    id: 'reed-diffuser',
-    imageUrl: 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&q=80&w=300',
-    imageAlt: 'Finished reed diffuser in an amber glass vessel',
+    id: 'new-in-the-lab-post',
+    imageUrl: newInTheLabPost,
+    imageAlt: 'NEW in the lab: fresh blends and sessions',
+    postUrl: 'https://www.instagram.com/p/DgRDSKBgL_d/',
   },
   {
-    id: 'solid-perfume',
-    imageUrl: 'https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&q=80&w=300',
-    imageAlt: 'Solid perfume keychain charms',
+    id: 'spring-blooming-post',
+    imageUrl: springBloomingPost,
+    imageAlt: 'Video: jacaranda blossoms against a blue sky with the Yokie Scent logo',
+    postUrl: 'https://www.instagram.com/p/DgMXmqPPq3A/',
   },
   {
     id: 'christmas-candles',

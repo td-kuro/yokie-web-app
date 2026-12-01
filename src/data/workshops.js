@@ -102,7 +102,7 @@ export const workshops = [
   {
     id: 'signature-800ml-candle',
     category: 'candles',
-    title: 'Signature 0.5 Litre Candle Studio',
+    title: 'Signature 0.5 Litre Extra Large Candle',
     description: 'Pour a large 0.5 litre candle in your own scent, then design your label and decorate the glass.',
     durationLabel: '2.5 Hrs',
     price: 150,
