@@ -5,8 +5,10 @@ export const siteConfig = {
   email: 'yokiehome_scentbar@gmail.com',
   location: 'Melbourne CBD & South Melbourne Pop-Ups',
   instagramHandle: '@yokiescents_melb_workshop',
-  // Profile link used by the gallery (photos, Instagram tile, follow link) and the footer.
+  // Profile link used by the footer.
   instagramUrl: 'https://www.instagram.com/yokiescents_melb_workshop/',
+  // Profile behind the Workshop Moments "view more" tile and link (src/pages/home/GallerySection.jsx).
+  galleryInstagramUrl: 'https://www.instagram.com/createwithyokiescents/',
   // Default booking calendar. A workshop's own `bookingUrls` or `calendlyUrl` (src/data/workshops.js) take priority.
   calendlyUrl: 'https://calendly.com/yokiehome-scentbar',
   // Set to true to show the At-Home DIY Craft Kits section, the cart and the shop links.

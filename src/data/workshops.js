@@ -70,7 +70,7 @@ export const workshops = [
     id: 'liquid-diffuser-blending',
     category: 'diffuser',
     title: 'Bespoke Diffuser Blending',
-    description: 'Blend your signature home scent from 40–50 notes, including exclusive Asian zen blends.',
+    description: 'Blend your signature home scent from 40 notes, including exclusive Asian zen blends.',
     durationLabel: '90 Mins',
     price: 115,
     launchPrice: true,
@@ -95,7 +95,7 @@ export const workshops = [
     accent: 'brand',
     inclusions: [
       '200ml Diffuser & Fibre Reeds, Gift-Boxed',
-      '40–50 Fragrances incl. Exclusive Asian Zen Blends',
+      '40 Fragrances incl. Exclusive Asian Zen Blends',
       'Japanese Tea & a Light Seasonal Snack',
     ],
   },

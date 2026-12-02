@@ -1,32 +1,18 @@
-import { Fragment } from 'react';
 import PopUpEventCard from '../../components/gallery/PopUpEventCard';
 import LoadErrorMessage from '../../components/ui/LoadErrorMessage';
 import { siteConfig } from '../../data/siteConfig';
 import { useGalleryImages, usePopUpEvents } from '../../hooks/useCatalog';
 
-const INSTAGRAM_LINK = { href: siteConfig.instagramUrl, target: '_blank', rel: 'noopener noreferrer' };
+const INSTAGRAM_LINK = { href: siteConfig.galleryInstagramUrl, target: '_blank', rel: 'noopener noreferrer' };
 
 function InstagramTile() {
   return (
     <a
       {...INSTAGRAM_LINK}
-      className="aspect-[4/5] rounded-2xl overflow-hidden bg-brand-300 hover:bg-brand-400 transition-colors flex flex-col items-center justify-center text-white p-4 text-center"
+      className="aspect-[4/5] rounded-2xl overflow-hidden bg-brand-300 hover:bg-brand-400 transition-colors flex flex-col items-center justify-center gap-2 text-white p-4 text-center"
     >
-      <i className="fa-brands fa-instagram text-2xl mb-1" aria-hidden="true" />
-      <span className="text-xs font-semibold [overflow-wrap:anywhere]">
-        {/* Allow line breaks after underscores, so a long handle wraps between words. */}
-        {siteConfig.instagramHandle.split('_').map((part, index) => (
-          <Fragment key={index}>
-            {index > 0 && (
-              <>
-                _<wbr />
-              </>
-            )}
-            {part}
-          </Fragment>
-        ))}
-      </span>
-      <span className="text-[10px] text-brand-100 mt-0.5">Follow on Instagram</span>
+      <i className="fa-brands fa-instagram text-2xl" aria-hidden="true" />
+      <span className="text-xs font-semibold leading-snug">Click here to view more on Instagram</span>
     </a>
   );
 }
